@@ -2510,7 +2510,7 @@ window.imoveis = [
     "endereco": "Rua Juvenal Garcia",
     "numero": "",
     "complemento": "",
-    "preco": "",
+    "preco": "R$ 1.610.000",
     "valorVenda": "",
     "valorAluguel": "",
     "condominioIsento": false,
