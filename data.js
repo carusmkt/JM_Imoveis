@@ -2534,11 +2534,6 @@ window.imoveis = [
       "images/7a86c846-ea83-4a14-a224-33457569c6fb-5.jpg",
       "images/7a86c846-ea83-4a14-a224-33457569c6fb-6.jpg",
       "images/7a86c846-ea83-4a14-a224-33457569c6fb-7.jpg",
-      "images/7a86c846-ea83-4a14-a224-33457569c6fb-8.jpg",
-      "images/7a86c846-ea83-4a14-a224-33457569c6fb-9.jpg",
-      "images/7a86c846-ea83-4a14-a224-33457569c6fb-10.jpg",
-      "images/7a86c846-ea83-4a14-a224-33457569c6fb-11.jpg",
-      "images/7a86c846-ea83-4a14-a224-33457569c6fb-12.jpg",
       "images/7a86c846-ea83-4a14-a224-33457569c6fb-13.jpg",
       "images/7a86c846-ea83-4a14-a224-33457569c6fb-14.jpg",
       "images/7a86c846-ea83-4a14-a224-33457569c6fb-15.jpg",
@@ -2563,16 +2558,17 @@ window.imoveis = [
       "images/7a86c846-ea83-4a14-a224-33457569c6fb-34.jpg",
       "images/7a86c846-ea83-4a14-a224-33457569c6fb-35.jpg",
       "images/7a86c846-ea83-4a14-a224-33457569c6fb-36.jpg",
-      "images/7a86c846-ea83-4a14-a224-33457569c6fb-37.jpg",
       "images/7a86c846-ea83-4a14-a224-33457569c6fb-38.jpg",
       "images/7a86c846-ea83-4a14-a224-33457569c6fb-39.jpg",
       "images/7a86c846-ea83-4a14-a224-33457569c6fb-40.jpg",
-      "images/7a86c846-ea83-4a14-a224-33457569c6fb-41.jpg",
-      "images/7a86c846-ea83-4a14-a224-33457569c6fb-42.jpg"
+      "images/4bb90243-4ad2-4187-9f4c-0e54b72c7cb6-0.jpg",
+      "images/4bb90243-4ad2-4187-9f4c-0e54b72c7cb6-1.jpg",
+      "images/4bb90243-4ad2-4187-9f4c-0e54b72c7cb6-2.jpg",
+      "images/4bb90243-4ad2-4187-9f4c-0e54b72c7cb6-3.jpg",
+      "images/4bb90243-4ad2-4187-9f4c-0e54b72c7cb6-4.jpg",
+      "images/4bb90243-4ad2-4187-9f4c-0e54b72c7cb6-5.jpg"
     ],
     "fotosComodos": [
-      "",
-      "",
       "",
       "",
       "",
@@ -2622,7 +2618,12 @@ window.imoveis = [
     ],
     "destaqueBadge": "",
     "badge": "Novo",
-    "caracteristicas": [],
+    "caracteristicas": [
+      "churrasqueira a carvão",
+      "Closet",
+      "cozinha integrada",
+      "Piscina privativa"
+    ],
     "caracteristicasCondominio": [],
     "descricao": "<p><strong>Residencial Los Alerces – Sobrado de Alto Padrão na Vila Operária, Itajaí/SC</strong></p><p>Com aproximadamente 175 m² de área construída, o Residencial Los Alerces reúne ambientes amplos, excelente iluminação natural, acabamentos de alto padrão e uma área de lazer privativa projetada para aproveitar momentos especiais em família.</p><p><strong>CARACTERÍSTICAS DO IMÓVEL</strong></p><p>- 3 suítes, sendo a principal com closet<br>- Sala com pé-direito duplo<br>- Cozinha integrada à lavanderia<br>- Lavabo<br>- Circulação lateral<br>- 2 vagas de garagem</p><p><strong>LAZER PRIVATIVO</strong></p><p>- Piscina<br>- Área de churrasqueira<br>- Fire pit (espaço de lareira externa)</p><p><strong>ACABAMENTOS E INFRAESTRUTURA</strong></p><p>- Porcelanato 90 x 90 cm na sala e na cozinha<br>- Piso vinílico na área íntima<br>- Infraestrutura para ar-condicionado split nas suítes e na sala<br>- Infraestrutura para água quente e fria<br>- Acabamentos de alto padrão</p><p><strong>LOCALIZAÇÃO</strong></p><p>Localizado na Rua Carlos Santana, 92, no bairro Vila Operária, em Itajaí/SC, o residencial está próximo à Univali, supermercados, postos de combustível e importantes vias de acesso da cidade.</p><p><strong>CONDIÇÕES DE NEGOCIAÇÃO</strong></p><p>- 30% de entrada e saldo com possibilidade de financiamento bancário após o habite-se<br>- Avalia-se a inclusão de imóveis, terrenos e automóveis na negociação<br>- Condições negociáveis</p><p>Incorporação imobiliária R.2/78.657.</p><p>Conheça pessoalmente todos os detalhes deste imóvel e descubra um novo significado para morar bem em Itajaí.</p><p>Agende sua visita.</p>",
     "descricaoMarkdown": "**Residencial Los Alerces – Sobrado de Alto Padrão na Vila Operária, Itajaí/SC**\n\nCom aproximadamente 175 m² de área construída, o Residencial Los Alerces reúne ambientes amplos, excelente iluminação natural, acabamentos de alto padrão e uma área de lazer privativa projetada para aproveitar momentos especiais em família.\n\n**CARACTERÍSTICAS DO IMÓVEL**\n\n- 3 suítes, sendo a principal com closet\n- Sala com pé-direito duplo\n- Cozinha integrada à lavanderia\n- Lavabo\n- Circulação lateral\n- 2 vagas de garagem\n\n**LAZER PRIVATIVO**\n\n- Piscina\n- Área de churrasqueira\n- Fire pit (espaço de lareira externa)\n\n**ACABAMENTOS E INFRAESTRUTURA**\n\n- Porcelanato 90 x 90 cm na sala e na cozinha\n- Piso vinílico na área íntima\n- Infraestrutura para ar-condicionado split nas suítes e na sala\n- Infraestrutura para água quente e fria\n- Acabamentos de alto padrão\n\n**LOCALIZAÇÃO**\n\nLocalizado na Rua Carlos Santana, 92, no bairro Vila Operária, em Itajaí/SC, o residencial está próximo à Univali, supermercados, postos de combustível e importantes vias de acesso da cidade.\n\n**CONDIÇÕES DE NEGOCIAÇÃO**\n\n- 30% de entrada e saldo com possibilidade de financiamento bancário após o habite-se\n- Avalia-se a inclusão de imóveis, terrenos e automóveis na negociação\n- Condições negociáveis\n\nIncorporação imobiliária R.2/78.657.\n\nConheça pessoalmente todos os detalhes deste imóvel e descubra um novo significado para morar bem em Itajaí.\n\nAgende sua visita."
