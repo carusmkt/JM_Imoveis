@@ -2497,7 +2497,7 @@ window.imoveis = [
   },
   {
     "id": "0022",
-    "nome": "Residencial Los Alerces",
+    "nome": "Sobrado com piscina",
     "construtora": "",
     "localizacao": "Centro, Itajaí",
     "cep": "88303-060",
