@@ -2497,7 +2497,7 @@ window.imoveis = [
   },
   {
     "id": "0022",
-    "nome": "Sobrado com piscina",
+    "nome": "Sobrado com piscina em Itajaí",
     "construtora": "",
     "localizacao": "Centro, Itajaí",
     "cep": "88303-060",
