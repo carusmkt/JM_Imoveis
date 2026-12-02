@@ -2529,10 +2529,10 @@ window.imoveis = [
     "areaUtil": "160 m²",
     "areaTotal": "",
     "imagens": [
+      "images/15737c4c-ed15-4445-9221-65638fb43933-3.jpg",
       "images/15737c4c-ed15-4445-9221-65638fb43933-0.jpg",
       "images/15737c4c-ed15-4445-9221-65638fb43933-1.jpg",
       "images/15737c4c-ed15-4445-9221-65638fb43933-2.jpg",
-      "images/15737c4c-ed15-4445-9221-65638fb43933-3.jpg",
       "images/15737c4c-ed15-4445-9221-65638fb43933-4.jpg",
       "images/15737c4c-ed15-4445-9221-65638fb43933-5.jpg",
       "images/15737c4c-ed15-4445-9221-65638fb43933-6.jpg",
@@ -2598,7 +2598,7 @@ window.imoveis = [
       "",
       ""
     ],
-    "imagem": "images/15737c4c-ed15-4445-9221-65638fb43933-0.jpg",
+    "imagem": "images/15737c4c-ed15-4445-9221-65638fb43933-3.jpg",
     "youtube": "https://youtu.be/uJWWD6lauBE",
     "badges": [
       "Novo"
